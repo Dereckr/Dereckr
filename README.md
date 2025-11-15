@@ -6,14 +6,31 @@ I'm Dereck, a student at Brigham Young University-Idaho interested in web develo
 
 ## About Me
 
-- I'm currently learning ...
-- My goals are to ...
-- Ask me about ...
+- I'm currently learning web development
+- My goals are to work directly with customers in the area of web development
+- Ask me about my hobbies
 
 ## Technologies and Tools
 
-- Proficient in: <List of Programming Languages or Technologies>
-- Skills: <Any Other Skills or Tools You Want to Highlight>
+- Proficient in:
+  •	HTML, CSS, JavaScript
+  •	Node.js
+  •	Next.js
+  •	Express
+  •	SQL
+  •	Python, C#
+  •	Visual Studio Code
+  •	pgAdmin
+  •	GitHub
+  •	Vercel, Render
+  •	Salesforce
+
+- Skills:
+  • Microsoft Office
+  •	Salesforce
+  • Speak English, Spanish, Portuguese and Japanese
+  
+  
 
 ## Let's Connect!
 
