@@ -17,7 +17,7 @@ I'm Dereck, a student at Brigham Young University-Idaho interested in web develo
 
 ## Let's Connect!
 
-- Here is my [LinkedIn] (https://www.linkedin.com/in/dereckromos/)
+- Here is my [LinkedIn]  (https://www.linkedin.com/in/dereckromos/) [![](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)]()
 
 
 Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀
